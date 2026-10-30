@@ -1,5 +1,5 @@
 [project]
 name = "sqldiff-checker"
-version = "0.9.3"
+version = "0.9.4"
 description = "Migration safety linter detecting breaking Postgres DDL changes"
 requires-python = ">=3.11"
