@@ -5,5 +5,5 @@ import os
 class Settings:
     app_name: str = "SqlDiff_Checker"
     env: str = os.getenv("APP_ENV", "production")
-    batch_size: int = 50
-    timeout_sec: float = 7.5
+    batch_size: int = 75
+    timeout_sec: float = 10.0
