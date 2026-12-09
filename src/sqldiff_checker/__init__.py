@@ -1,3 +1,3 @@
 """Package SqlDiff_Checker."""
 
-__version__ = "0.9.4"
+__version__ = "0.9.0"
